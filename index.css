@@ -1,0 +1,73 @@
+* {
+    box-sizing: border-box;
+  }
+  
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+    .container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    width: 320px;
+    max-width: 90vw;
+    text-align: center;
+  }
+  
+  .balance {
+    color: #2E7D32; 
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+  }
+  
+  button {
+    width: 100%;
+    padding: 0.75rem;
+    margin: 0.25rem 0;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button.deposit {
+    background-color: #4CAF50; 
+  }
+  
+  button.deposit:hover {
+    background-color: #388E3C;
+  }
+  
+  button.withdraw {
+    background-color: #F44336; 
+  }
+  
+  button.withdraw:hover {
+    background-color: #D32F2F;
+  }
+  
+
+  @media (max-width: 400px) {
+    .container {
+      width: 90vw;
+      padding: 1.5rem;
+    }
+    .balance {
+      font-size: 1.5rem;
+    }
+    button {
+      font-size: 0.9rem;
+      padding: 0.65rem;
+    }
+  }
